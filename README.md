@@ -1,6 +1,8 @@
 
 # Project Overview
 
+This project was developed as part of a Full Stack Web Development course. It was created for educational purposes to apply and practice full-stack development concepts and technologies.
+
 This project is a web application composed of three main directories:
 
 - **api**: Backend using Django.
